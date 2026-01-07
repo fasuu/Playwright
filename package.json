@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "run test" : "npx playwright test parafumfilters.spec.ts --headed",
+    "run test1" : "npx playwright test parafumfilters.spec.ts --headed"
+    },
   "keywords": [],
   "author": "",
   "license": "ISC",

@@ -54,10 +54,6 @@ test.describe('Douglas Parfum filters - data driven', { tag: '@WebUI' }, () => {
         const filtersPanel = new FiltersPanel(page);
         const productList = new ProductList(page);
 
-        if (await acceptCookiesButton.isVisible()) {
-          await acceptCookiesButton.click();
-        }
-
         await filtersPanel.clickonallfilter();
         await filtersPanel.apply(tc.filters);
 
